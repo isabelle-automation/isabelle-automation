@@ -28,7 +28,7 @@ A trilingual (EN/ES/PT) management platform for cleaning companies, built for th
 
 ## 📚 Currently studying
 
-I'm deepening my Python and Playwright practice and studying test architecture — deliberately, in the open, on the suite above: every concept I learn gets applied to a real journey protecting a real product. My background before tech is 12 years in professional childcare, where meticulous records, reliability, and being trusted inside people's homes were the job — the same instincts, pointed at software.
+I'm deepening my Python and Playwright practice and studying test architecture — deliberately, in the open, on the suite above: every concept I learn gets applied to a real journey protecting a real product. Before tech, my background was operations and service work, where meticulous records, reliability, and follow-through were the job — the same instincts, pointed at software.
 
 ---
 
